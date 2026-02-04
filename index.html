@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="Logo"><svg xmlns="http://www.w3.org/2000/svg" height="34" width="34" viewBox="0 0 640 640"><path fill="#FFD43B" d="M232.6 56.1C225.9 51.7 217.5 50.9 210.1 53.9C202.7 56.9 197.4 63.5 195.9 71.3L175 174.6L71.7 195.4C63.9 197 57.3 202.4 54.3 209.7C51.3 217 52.1 225.5 56.5 232.2L114.7 320L56.5 407.8C52.1 414.5 51.3 422.9 54.3 430.3C57.3 437.7 63.9 443.1 71.7 444.6L175 465.4L195.9 568.7C197.5 576.5 202.9 583.1 210.2 586.1C217.5 589.1 226 588.3 232.7 583.9L320.5 525.7L408.3 583.9C415 588.3 423.4 589.1 430.8 586.1C438.2 583.1 443.6 576.5 445.1 568.7L466 465.5L569.2 444.6C577 443 583.6 437.6 586.6 430.3C589.6 423 588.8 414.5 584.4 407.8L526.2 320L584.4 232.2C588.8 225.5 589.6 217.1 586.6 209.7C583.6 202.3 577 196.9 569.2 195.4L465.8 174.6L445 71.3C443.4 63.5 438 57 430.6 53.9C423.2 50.8 414.8 51.7 408.1 56.1L320.4 114.3L232.6 56.1zM218.9 199.7L235.9 115.8L307.2 163.1C315.2 168.4 325.7 168.4 333.7 163.1L405 115.8L422 199.7C423.9 209.2 431.3 216.5 440.8 218.5L524.7 235.5L477.4 306.8C472.1 314.8 472.1 325.3 477.4 333.3L524.7 404.6L440.8 421.6C431.3 423.5 423.9 430.9 422 440.4L405 524.3L333.7 477C325.7 471.7 315.2 471.7 307.2 477L235.9 524.3L218.9 440.4C217 430.9 209.6 423.5 200.1 421.6L116.2 404.6L163.5 333.3C168.8 325.3 168.8 314.8 163.5 306.8L116.2 235.5L200.1 218.5C209.6 216.6 216.9 209.2 218.9 199.7zM271.6 320C271.6 293.3 293.3 271.6 320 271.6C346.7 271.6 368.4 293.3 368.4 320C368.4 346.7 346.7 368.4 320 368.4C293.3 368.4 271.6 346.7 271.6 320zM416.4 320C416.4 266.8 373.2 223.6 320 223.6C266.8 223.6 223.6 266.8 223.6 320C223.6 373.2 266.8 416.4 320 416.4C373.2 416.4 416.4 373.2 416.4 320z"/></svg><h1>weather now</h1></div>
+        <div class="settings">
+                <i class="fa-solid fa-gear"></i>
+            <select>
+                <option value="1">Units</option>
+                <option value="2">other</option>
+            </select>
+        </div>
+    </div>
+    <div class="hero">
+        <h2>How's the sky looking today?</h2>
+        <input type="text"  placeholder="Search for a city...">
+        <button>Search</button>
+    </div>
+    <div class="content">
+    <div class="weather">
+        <div class="weather-info">
+        <h2 class="location">Cairo, Egypt</h2>
+        <p class="time">Tuessday, Aug 5, 2025</p>
+        <p class="degree-now"><i class="fa-solid fa-cloud now-wether"></i><i>20°</i></p>
+        </div>
+        <div class="properties">
+            <div class="card card-1">Feels Like <span>19°</span></div>
+            <div class="card card-2">humidity <span>46%</span> </div>
+            <div class="card card-3">Wind <span>14km/h</span> </div>
+            <div class="card card-4">Precipitation <span>0mm</span></div>
+        </div>
+    </div>
+
+    <div class="hourly-forecast">
+        <div class="hour-items">
+            <div class="header-hour">
+        <p class="hour">Hourly forecast</p> 
+
+    <select>
+        <option value="1">Saturday</option>
+        <option value="2">Sunday</option>
+        <option value="3">Monday</option>
+        <option value="4">Monday</option>
+        <option value="5">Wednesday</option>
+        <option value="6">Thursday</option>        
+        <option value="7">Friday</option>
+    </select>        
+    </div>
+    <ul>
+            <li>3 PM <span>20°</span></li>
+            <li>4 PM <span>25°</span></li>
+            <li>5 PM <span>30°</span></li>
+            <li>6 PM <span>35°</span></li>
+            <li>7 PM <span>40°</span></li>
+            <li>8 PM <span>40°</span></li>
+            <li>9 PM <span>20°</span></li>
+            <li>10 PM<span>20°</span></li>
+        </ul>
+        </div>
+    </div>
+    <div class="daily-forecast">
+        <p>Daily forecast</p>
+        <div class="cards">
+            <div class="weeks">
+                <p class="week-day">Sunday</p>
+                <i class="fa-solid fa-cloud"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">15</p> 
+            </div>
+            <div class="weeks">
+                <p class="week-day">Monday</p> 
+                <i class="fa-solid fa-cloud-showers-heavy"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">14</p> 
+            </div>
+            <div class="weeks">
+                <p class="week-day">Tuesday</p> 
+                <i class="fa-solid fa-cloud-sun-rain"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">14</p> 
+            </div>
+            <div class="weeks">
+                <p class="week-day">Wednesday</p> 
+                <i class="fa-solid fa-sun"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">14</p> 
+            </div>
+            <div class="weeks">
+                <p class="week-day">Thursday</p> 
+                <i class="fa-solid fa-wind"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">14</p> 
+            </div>
+            <div class="weeks">
+                <p class="week-day">Friday</p> 
+                <i class="fa-solid fa-cloud-moon-rain"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">14</p> 
+            </div>
+            <div class="weeks">
+                <p class="week-day">Saturday</p> 
+                <i class="fa-regular fa-snowflake"></i>
+                <p class="maxTemp">20</p> 
+                <p class="minTemp">14</p> 
+            </div>        
+        </div>
+    </div>
+    </div>
+</body>
+</html>
